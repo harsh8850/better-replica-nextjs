@@ -1,0 +1,15 @@
+.header{background:white;border-bottom:1px solid #eee}
+.header .container{display:flex;align-items:center;justify-content:space-between;padding:1rem}
+.logo{font-weight:700}
+.nav a{margin-left:1rem}
+.hero{background:#f8fafc;padding:2rem 0}
+.heroInner{max-width:600px}
+.ctas{margin-top:1rem}
+.btn{background:var(--accent);color:white;padding:0.6rem 1rem;border-radius:8px}
+.ghost{margin-left:1rem;padding:0.6rem 1rem;border-radius:8px;border:1px solid #ddd}
+.heroImage{width:300px;height:auto;display:inline-block;margin-left:2rem}
+
+@media(max-width:800px){
+  .hero .container{display:block}
+  .heroImage{display:block;margin:1rem auto 0;width:100%}
+}

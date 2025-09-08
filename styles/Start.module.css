@@ -1,0 +1,4 @@
+.startWrap{padding:2rem 0}
+.form{display:grid;gap:0.8rem;max-width:520px}
+.form label{display:block}
+.form button{background:var(--accent);color:white;padding:0.6rem;border-radius:8px}
